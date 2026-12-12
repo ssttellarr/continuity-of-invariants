@@ -1,8 +1,9 @@
-# Continuity of Invariants: The Stability Deficit Principle
 
-**Author:** O. Akhiev  
-**Preprint Version:** v1.1 (Updated Operational Edition, December 2026)  
-**Simulation Suite:** `simulation.py` (v5.1)
+Continuity of Invariants: The Stability Deficit Principle
+
+Author: O. Akhiev
+Preprint Version: v1.1 (Updated Operational Edition, December 2026)
+Simulation Suites: simulation.py (v5.1) & marl_experiment.py (v5.2)
 
 ---
 
