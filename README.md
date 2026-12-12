@@ -1,6 +1,6 @@
 # Continuity of Invariants: The Stability Deficit Principle
 
-**Author:** Osman Akhiev  
+**Author:** O. Akhiev  
 **Preprint Version:** v1.1 (Updated Operational Edition, December 2026)  
 **Simulation Suite:** `simulation.py` (v5.1)
 
