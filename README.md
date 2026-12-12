@@ -55,7 +55,7 @@ If you reference this conceptual framework or simulation code, please cite:
 
 ```bibtex
 @misc{akhiev2026continuity,
-  author       = {Akhiev, Osman},
+  author       = {Akhiev, O.},
   title        = {Continuity of Invariants: The Stability Deficit Principle and the Emergence of Complex Systems},
   year         = {2026},
   month        = {December},
