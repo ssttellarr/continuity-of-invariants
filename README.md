@@ -1,6 +1,6 @@
 # Continuity of Invariants: The Stability Deficit Principle
 
-**Author:** Osman Akhiev  
+**Author:** O. Akhiev  
 **Preprint Version:** v2.0 (Extended Edition with Anti-Spoofing & Deep MARL Benchmarks, December 2026)  
 **Unified Simulation Suite:** `simulation_v6_0.py`  
 **Repository:** [github.com/ssttellarr/continuity-of-invariants](https://github.com/ssttellarr/continuity-of-invariants)
@@ -61,7 +61,7 @@ python simulation_v6_0.py
 
 ```bibtex
 @misc{akhiev2026continuity_v2,
-  author       = {Akhiev, Osman},
+  author       = {Akhiev, O.},
   title        = {Continuity of Invariants: The Stability Deficit Principle and the Emergence of Complex Systems},
   year         = {2026},
   month        = {December},
