@@ -3,6 +3,7 @@
 **Author:** Osman Akhiev  
 **Preprint Version:** v3.0 (Open-Weight LLM Verification Edition, December 2026)  
 **Simulation & LLM Suite:** `simulation_v6_0.py` + `LLM_Ethics2_Prototype_Colab_v3_2.ipynb`
+https://doi.org/10.5281/zenodo.25152286
 
 ---
 
