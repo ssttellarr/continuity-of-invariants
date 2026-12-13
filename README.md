@@ -48,7 +48,8 @@ Using Dual Learning Rates (`6e-5` for LoRA weights, `2.5e-3` for bottleneck/prob
 
 ### Run Tabular & MARL Simulations
 ```bash
-pip install -r requirements.txt
+pip install numpy matplotlib
+
 python simulation_v6_0.py
 ```
 
